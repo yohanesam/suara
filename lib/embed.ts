@@ -22,3 +22,12 @@ export async function embedQuery(text: string) {
   });
   return embedding;
 }
+// Step B (themes): compare complaints with EACH OTHER, so both sides get the same task type.
+// We embed the AI's ringkasan_baku, never the raw slang.
+export async function embedForSimilarity(texts: string[]) {
+  const { embeddings } = await embedMany({
+    model, values: texts,
+    providerOptions: { google: { outputDimensionality: DIMS, taskType: 'SEMANTIC_SIMILARITY' } },
+  });
+  return embeddings;
+}

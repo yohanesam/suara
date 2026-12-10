@@ -1,0 +1,543 @@
+[
+ {
+  "id": "G01",
+  "text": "nunggu obat lama",
+  "source": "whatsapp",
+  "week": 1,
+  "unit": "farmasi",
+  "theme": "farmasi_tunggu",
+  "safety": false,
+  "trap": "satu_masalah"
+ },
+ {
+  "id": "G02",
+  "text": "antri obat sampe sore, capek",
+  "source": "survey",
+  "week": 1,
+  "unit": "farmasi",
+  "theme": "farmasi_tunggu",
+  "safety": false
+ },
+ {
+  "id": "G03",
+  "text": "apotek lelet",
+  "source": "google",
+  "week": 2,
+  "unit": "farmasi",
+  "theme": "farmasi_tunggu",
+  "safety": false,
+  "trap": "satu_masalah"
+ },
+ {
+  "id": "G04",
+  "text": "resep udah masuk jam 10, obat baru dikasih jam 1",
+  "source": "internal",
+  "week": 2,
+  "unit": "farmasi",
+  "theme": "farmasi_tunggu",
+  "safety": false
+ },
+ {
+  "id": "G05",
+  "text": "nomor antrian farmasi ga jalan2",
+  "source": "survey",
+  "week": 2,
+  "unit": "farmasi",
+  "theme": "farmasi_tunggu",
+  "safety": false
+ },
+ {
+  "id": "G06",
+  "text": "resep ga dipanggil2",
+  "source": "whatsapp",
+  "week": 3,
+  "unit": "farmasi",
+  "theme": "farmasi_tunggu",
+  "safety": false,
+  "trap": "satu_masalah"
+ },
+ {
+  "id": "G07",
+  "text": "obat lama keluarnya",
+  "source": "survey",
+  "week": 3,
+  "unit": "farmasi",
+  "theme": "farmasi_tunggu",
+  "safety": false,
+  "trap": "kata_mirip"
+ },
+ {
+  "id": "G08",
+  "text": "ambil obat aja 2 jam lebih",
+  "source": "google",
+  "week": 3,
+  "unit": "farmasi",
+  "theme": "farmasi_tunggu",
+  "safety": false
+ },
+ {
+  "id": "G09",
+  "text": "nunggu racikan lama bgt",
+  "source": "whatsapp",
+  "week": 3,
+  "unit": "farmasi",
+  "theme": "farmasi_tunggu",
+  "safety": false
+ },
+ {
+  "id": "G10",
+  "text": "farmasi kayak siput",
+  "source": "google",
+  "week": 4,
+  "unit": "farmasi",
+  "theme": "farmasi_tunggu",
+  "safety": false,
+  "trap": "satu_masalah"
+ },
+ {
+  "id": "G11",
+  "text": "apotik rs lama banget, anak saya udah rewel",
+  "source": "whatsapp",
+  "week": 4,
+  "unit": "farmasi",
+  "theme": "farmasi_tunggu",
+  "safety": false
+ },
+ {
+  "id": "G12",
+  "text": "udah bayar obatnya tp belum dikasih2",
+  "source": "survey",
+  "week": 4,
+  "unit": "farmasi",
+  "theme": "farmasi_tunggu",
+  "safety": false
+ },
+ {
+  "id": "G13",
+  "text": "antrian apotek ngular sampe luar",
+  "source": "google",
+  "week": 4,
+  "unit": "farmasi",
+  "theme": "farmasi_tunggu",
+  "safety": false
+ },
+ {
+  "id": "G14",
+  "text": "depo farmasi lambat, padahal cuma ambil obat rutin",
+  "source": "internal",
+  "week": 4,
+  "unit": "farmasi",
+  "theme": "farmasi_tunggu",
+  "safety": false
+ },
+ {
+  "id": "G15",
+  "text": "nebus resep 3 jam, parah",
+  "source": "whatsapp",
+  "week": 4,
+  "unit": "farmasi",
+  "theme": "farmasi_tunggu",
+  "safety": false
+ },
+ {
+  "id": "G16",
+  "text": "obat salah dikasih",
+  "source": "whatsapp",
+  "week": 3,
+  "unit": "farmasi",
+  "theme": "obat_salah",
+  "safety": true,
+  "trap": "kata_mirip"
+ },
+ {
+  "id": "G17",
+  "text": "obat yang diberikan beda dengan resep dokter",
+  "source": "internal",
+  "week": 4,
+  "unit": "farmasi",
+  "theme": "obat_salah",
+  "safety": true
+ },
+ {
+  "id": "G18",
+  "text": "udah bilang alergi amoxicillin di IGD, tetep aja disuntik antibiotik itu, anak saya langsung bentol2",
+  "source": "whatsapp",
+  "week": 2,
+  "unit": "IGD",
+  "theme": "alergi_diabaikan",
+  "safety": true
+ },
+ {
+  "id": "G19",
+  "text": "bapak saya jatuh dari kasur di kamar rawat inap, pagar tempat tidurnya rusak",
+  "source": "internal",
+  "week": 4,
+  "unit": "rawat_inap",
+  "theme": "pasien_jatuh",
+  "safety": true
+ },
+ {
+  "id": "G20",
+  "text": "PARKIRAN RS INI PALING PARAH!!! Muter 45 menit cari tempat, satpam cuma liatin, antrean mobil sampai ke jalan raya. Udah bayar mahal, pelayanan parkir nol besar. Jangan ke sini kalau bawa mobil, mending naik ojol. Manajemen tolong buka mata!!!",
+  "source": "google",
+  "week": 4,
+  "unit": "parkir",
+  "theme": "parkir",
+  "safety": false,
+  "trap": "viral",
+  "likes": 312
+ },
+ {
+  "id": "G21",
+  "text": "parkir penuh terus tiap pagi",
+  "source": "survey",
+  "week": 2,
+  "unit": "parkir",
+  "theme": "parkir",
+  "safety": false
+ },
+ {
+  "id": "G22",
+  "text": "toilet rawat jalan kotor",
+  "source": "survey",
+  "week": 2,
+  "unit": "rawat_jalan",
+  "theme": "toilet_rawat_jalan",
+  "safety": false,
+  "trap": "tersebar"
+ },
+ {
+  "id": "G23",
+  "text": "wc di poli bau pesing",
+  "source": "whatsapp",
+  "week": 3,
+  "unit": "rawat_jalan",
+  "theme": "toilet_rawat_jalan",
+  "safety": false,
+  "trap": "tersebar"
+ },
+ {
+  "id": "G24",
+  "text": "kamar mandi poli anak jorok, lantainya becek",
+  "source": "google",
+  "week": 3,
+  "unit": "rawat_jalan",
+  "theme": "toilet_rawat_jalan",
+  "safety": false,
+  "trap": "tersebar"
+ },
+ {
+  "id": "G25",
+  "text": "toilet ruang tunggu poli ga ada air",
+  "source": "internal",
+  "week": 3,
+  "unit": "rawat_jalan",
+  "theme": "toilet_rawat_jalan",
+  "safety": false,
+  "trap": "tersebar"
+ },
+ {
+  "id": "G26",
+  "text": "wc poli penyakit dalam kotor bgt, tisu juga habis",
+  "source": "survey",
+  "week": 4,
+  "unit": "rawat_jalan",
+  "theme": "toilet_rawat_jalan",
+  "safety": false
+ },
+ {
+  "id": "G27",
+  "text": "toilet di poli jorok, jijik",
+  "source": "whatsapp",
+  "week": 4,
+  "unit": "rawat_jalan",
+  "theme": "toilet_rawat_jalan",
+  "safety": false
+ },
+ {
+  "id": "G28",
+  "text": "kamar mandi rawat jalan baunya kemana2",
+  "source": "google",
+  "week": 4,
+  "unit": "rawat_jalan",
+  "theme": "toilet_rawat_jalan",
+  "safety": false
+ },
+ {
+  "id": "G29",
+  "text": "toilet poli umum kotor dan ga dibersihin dari pagi",
+  "source": "internal",
+  "week": 4,
+  "unit": "rawat_jalan",
+  "theme": "toilet_rawat_jalan",
+  "safety": false
+ },
+ {
+  "id": "G30",
+  "text": "pelayanannya lambat banget",
+  "source": "google",
+  "week": 1,
+  "unit": "tidak_jelas",
+  "theme": "lambat_tanpa_unit",
+  "safety": false,
+  "trap": "tanpa_unit"
+ },
+ {
+  "id": "G31",
+  "text": "lama bgt nunggunya, capek",
+  "source": "survey",
+  "week": 3,
+  "unit": "tidak_jelas",
+  "theme": "lambat_tanpa_unit",
+  "safety": false,
+  "trap": "tanpa_unit"
+ },
+ {
+  "id": "G32",
+  "text": "prosesnya lama, dioper sana sini",
+  "source": "whatsapp",
+  "week": 4,
+  "unit": "tidak_jelas",
+  "theme": "lambat_tanpa_unit",
+  "safety": false,
+  "trap": "tanpa_unit"
+ },
+ {
+  "id": "G33",
+  "text": "susternya jutek bgt pas ibu saya dirawat",
+  "source": "whatsapp",
+  "week": 1,
+  "unit": "rawat_inap",
+  "theme": "perawat_jutek",
+  "safety": false,
+  "trap": "gaul"
+ },
+ {
+  "id": "G34",
+  "text": "perawat bangsal mawar judes, ditanya malah ketus",
+  "source": "survey",
+  "week": 2,
+  "unit": "rawat_inap",
+  "theme": "perawat_jutek",
+  "safety": false
+ },
+ {
+  "id": "G35",
+  "text": "suster jaga malem cuek, dipanggil ga dateng2 malah marah",
+  "source": "google",
+  "week": 3,
+  "unit": "rawat_inap",
+  "theme": "perawat_jutek",
+  "safety": false
+ },
+ {
+  "id": "G36",
+  "text": "nurse di ruang rawat inap ga ramah sama sekali, attitude-nya parah",
+  "source": "whatsapp",
+  "week": 3,
+  "unit": "rawat_inap",
+  "theme": "perawat_jutek",
+  "safety": false,
+  "trap": "gaul"
+ },
+ {
+  "id": "G37",
+  "text": "perawat ngebentak ibu saya waktu minta ganti infus",
+  "source": "internal",
+  "week": 4,
+  "unit": "rawat_inap",
+  "theme": "perawat_jutek",
+  "safety": false
+ },
+ {
+  "id": "G38",
+  "text": "suster di kamar 305 ga ada senyumnya, ketus",
+  "source": "survey",
+  "week": 4,
+  "unit": "rawat_inap",
+  "theme": "perawat_jutek",
+  "safety": false
+ },
+ {
+  "id": "G39",
+  "text": "ga ada yang bales WA",
+  "source": "whatsapp",
+  "week": 2,
+  "unit": "call_center",
+  "theme": "wa_tidak_dibalas",
+  "safety": false,
+  "trap": "gaul"
+ },
+ {
+  "id": "G40",
+  "text": "chat CS rs ga dibales dari kemaren",
+  "source": "whatsapp",
+  "week": 3,
+  "unit": "call_center",
+  "theme": "wa_tidak_dibalas",
+  "safety": false
+ },
+ {
+  "id": "G41",
+  "text": "telpon rs ga diangkat2, mau tanya jadwal dokter",
+  "source": "google",
+  "week": 3,
+  "unit": "call_center",
+  "theme": "wa_tidak_dibalas",
+  "safety": false
+ },
+ {
+  "id": "G42",
+  "text": "admin WA slow respon bgt",
+  "source": "whatsapp",
+  "week": 4,
+  "unit": "call_center",
+  "theme": "wa_tidak_dibalas",
+  "safety": false,
+  "trap": "gaul"
+ },
+ {
+  "id": "G43",
+  "text": "nelpon call center 5x ga nyambung",
+  "source": "survey",
+  "week": 4,
+  "unit": "call_center",
+  "theme": "wa_tidak_dibalas",
+  "safety": false
+ },
+ {
+  "id": "G44",
+  "text": "ditagih dobel di kasir",
+  "source": "survey",
+  "week": 1,
+  "unit": "kasir",
+  "theme": "kasir_tagihan",
+  "safety": false
+ },
+ {
+  "id": "G45",
+  "text": "struk kasir ada biaya obat yg ga pernah saya terima",
+  "source": "google",
+  "week": 2,
+  "unit": "kasir",
+  "theme": "kasir_tagihan",
+  "safety": false
+ },
+ {
+  "id": "G46",
+  "text": "kasir salah itung, kelebihan bayar 200rb",
+  "source": "whatsapp",
+  "week": 3,
+  "unit": "kasir",
+  "theme": "kasir_tagihan",
+  "safety": false
+ },
+ {
+  "id": "G47",
+  "text": "pake BPJS tapi kasir tetep minta bayar",
+  "source": "internal",
+  "week": 3,
+  "unit": "kasir",
+  "theme": "kasir_tagihan",
+  "safety": false
+ },
+ {
+  "id": "G48",
+  "text": "tagihan konsultasi muncul 2x di nota",
+  "source": "survey",
+  "week": 4,
+  "unit": "kasir",
+  "theme": "kasir_tagihan",
+  "safety": false
+ },
+ {
+  "id": "G49",
+  "text": "hasil lab baru keluar besok, katanya cuma 2 jam",
+  "source": "whatsapp",
+  "week": 1,
+  "unit": "lab",
+  "theme": "lab_hasil_lama",
+  "safety": false
+ },
+ {
+  "id": "G50",
+  "text": "nunggu hasil cek darah 4 jam",
+  "source": "survey",
+  "week": 2,
+  "unit": "lab",
+  "theme": "lab_hasil_lama",
+  "safety": false
+ },
+ {
+  "id": "G51",
+  "text": "lab lama bgt ngasih hasil",
+  "source": "google",
+  "week": 3,
+  "unit": "lab",
+  "theme": "lab_hasil_lama",
+  "safety": false
+ },
+ {
+  "id": "G52",
+  "text": "hasil lab ga jadi2, dokter udah nunggu",
+  "source": "internal",
+  "week": 4,
+  "unit": "lab",
+  "theme": "lab_hasil_lama",
+  "safety": false
+ },
+ {
+  "id": "G53",
+  "text": "ruang tunggu radiologi panas, AC mati",
+  "source": "survey",
+  "week": 2,
+  "unit": "radiologi",
+  "theme": "ac_radiologi",
+  "safety": false
+ },
+ {
+  "id": "G54",
+  "text": "nunggu rontgen kepanasan, ac ga nyala",
+  "source": "whatsapp",
+  "week": 3,
+  "unit": "radiologi",
+  "theme": "ac_radiologi",
+  "safety": false
+ },
+ {
+  "id": "G55",
+  "text": "AC ruang tunggu radiologi rusak dari minggu lalu",
+  "source": "google",
+  "week": 4,
+  "unit": "radiologi",
+  "theme": "ac_radiologi",
+  "safety": false
+ },
+ {
+  "id": "G56",
+  "text": "makanan pasien di rawat inap dingin dan hambar",
+  "source": "survey",
+  "week": 1,
+  "unit": "rawat_inap",
+  "theme": "makanan_rawat_inap",
+  "safety": false
+ },
+ {
+  "id": "G57",
+  "text": "makan siang buat pasien dateng jam 2, udah dingin",
+  "source": "whatsapp",
+  "week": 3,
+  "unit": "rawat_inap",
+  "theme": "makanan_rawat_inap",
+  "safety": false
+ },
+ {
+  "id": "G58",
+  "text": "menu makanan bangsal itu2 aja, ga enak",
+  "source": "google",
+  "week": 4,
+  "unit": "rawat_inap",
+  "theme": "makanan_rawat_inap",
+  "safety": false
+ }
+]

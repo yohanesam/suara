@@ -18,6 +18,8 @@ From scattered patient complaints to tracked actions. Next.js + Supabase + Claud
 
 The full journey of one message is in `lib/pipeline.ts`.
 
+**Themes from slang** (normalize → embed → group → name → score, on local Postgres + pgvector, with a 58-item golden set): see [THEMES.md](THEMES.md).
+
 ## Security in one breath
 
 - Login with Supabase Auth. `proxy.ts` sends logged-out visitors to `/login`.

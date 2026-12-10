@@ -36,7 +36,7 @@ const WEEKLY: Record<keyof typeof THEMES, number[]> = {
 };
 
 // The last 4 Mondays (Jakarta time), ending with THIS week, so the demo always looks current.
-function weekStarts() {
+export function weekStarts() {
   const jkt = new Date(Date.now() + 7 * 3600e3); // Jakarta wall clock, read with getUTC*
   const daysSinceMonday = (jkt.getUTCDay() + 6) % 7;
   const monday = Date.UTC(jkt.getUTCFullYear(), jkt.getUTCMonth(), jkt.getUTCDate() - daysSinceMonday);
