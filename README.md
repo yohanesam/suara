@@ -1,36 +1,44 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# SuaraPasien
 
-## Getting Started
+From scattered patient complaints to tracked actions. Next.js + Supabase + Claude + Gemini embeddings + Telegram.
 
-First, run the development server:
+## Where AI does real work
+
+| Step | Who | File |
+|---|---|---|
+| Mask phone, email, NIK, medical record numbers | Code (regex) | `lib/ingest.ts` |
+| Complaint, praise, question, spam or junk? Which unit? Mask names | **AI** | `lib/screen.ts` |
+| Priority P1–P3, safety flag | **AI** | `lib/triage.ts` |
+| Which theme? (existing or new) | **AI**, checked by code | `lib/themes.ts` |
+| Known issue? (vector search, then judgment) | Gemini embeddings + **AI**, checked by code | `lib/vectorstore.ts`, `lib/rag.ts` |
+| Impact score, weekly counts, spike detection | Code + SQL | `lib/themes.ts`, `lib/trends.ts`, `supabase/trends.sql` |
+| Why did it spike? | **AI**, from the complaints only | `lib/trends.ts` |
+| Draft the message to the unit head | **AI** | `lib/cases.ts` |
+| Approve and send, deadline, close | A person approves, code sends | `lib/cases.ts`, `app/actions.ts` |
+
+The full journey of one message is in `lib/pipeline.ts`.
+
+## Security in one breath
+
+- Login with Supabase Auth. `proxy.ts` sends logged-out visitors to `/login`.
+- Roles live in `app_metadata` (users can't edit it). Every server action checks the role again (`lib/auth.ts`). Hiding a button isn't the security; the check is.
+- The browser never talks to the database: RLS is on, and only the server uses the secret key.
+- Telegram messages are plain text (no HTML injection). Input is length-limited.
+
+## Setup (once)
+
+1. Supabase SQL Editor: run `supabase/knowledge.sql`, `supabase/trends.sql`, `supabase/cases.sql` (already done in rehearsal).
+2. Supabase → Authentication → Users → **Add user** for each person (tick *Auto Confirm User*).
+3. Supabase → Authentication → Sign In / Providers → turn **off** *Allow new users to sign up*.
+4. Edit the email in `supabase/auth.sql`, then run it to make the Komite Mutu user an approver.
+5. `.env.local` needs: `ANTHROPIC_API_KEY`, `GOOGLE_GENERATIVE_AI_API_KEY`, `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`, `SUPABASE_SECRET_KEY`, `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`.
+
+## Before a demo
 
 ```bash
+npx tsx --env-file=.env.local scripts/seed-weeks.ts      # 4 weeks of data, ending THIS week (wipes processed_complaints)
+npx tsx --env-file=.env.local scripts/seed-knowledge.ts  # past issues for RAG (wipes rows added by closing cases)
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Eval: `npx tsx --env-file=.env.local eval/screen.ts` (costs API calls: 43 cases × 3 runs).
